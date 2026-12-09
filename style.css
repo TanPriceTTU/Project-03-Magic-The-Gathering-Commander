@@ -1,0 +1,48 @@
+/* Typography */
+h1 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 36px;
+    color: #1b3b6f;
+}
+
+p {
+    font-family: 'EB Garamond', 'Times New Roman', serif;
+    font-size: 18px;
+    color: #2c5e5a;
+}
+
+h2 {
+    font-family: 'Cinzel', Georgia, sans-serif;
+    font-size: 24px;
+    color: #821d1d;
+}
+
+li {
+    font-family: 'EB Garamond','Times New Roman', serif;
+    font-size: 16px;
+    color: #607332 
+}
+
+/* color */
+body {
+    background-color: #f4ebd9;
+}
+
+/* Box Model */
+body {
+    Margin: 0;
+    Padding: 24px;
+}
+
+h1 {
+    margin-bottom: 12px;
+    border-bottom: 3px solid #9c6b25;
+    padding-bottom: 8px;
+}
+
+p {
+    margin: 16px 0;
+    padding: 12px;
+    border: 2px solid #9c6b25
+}
+
